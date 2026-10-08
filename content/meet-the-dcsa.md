@@ -77,7 +77,9 @@ The Admiral of the Punts is responsible for all the punt club's vessels, includi
         Vacant<br/>
         <p align="justify">
 <br><br>
+Hey! I'm Peter, a first year PhD student in Management specializing in organisation theory. Currently, my work is focusing on how constructive deviance shapes resilience in crisis-affected organizations and investigating compassion organizing as a driver for this process. When I'm not at Judge Business School, you can find me playing board games, watching anime, or discovering a new part of Cambridge. Feel free to reach out if you need a listening ear, assistance or a new friend!
 
+<br><br>
 The BAME officer works with college to further the needs of Black, Indigenous, and People of Colour’ (BIPOC) students, to create initiatives through which we can create a space that allows BIPOC students to reach their full potential, and better the everyday experience of life in Cambridge, as well as to figure out ways to deal with structural racism and increasing access for BIPOC.
         </p>
     </td></tr>
