@@ -74,7 +74,7 @@ The Admiral of the Punts is responsible for all the punt club's vessels, includi
     <td style="vertical-align: middle">
         <strong>BAME Officer</strong><br/>
         dcsa_bame@darwin.cam.ac.uk<br>
-        Vacant<br/>
+        Peter GRANSTON<br/>
         <p align="justify">
 <br><br>
 Hey! I'm Peter, a first year PhD student in Management specializing in organisation theory. Currently, my work is focusing on how constructive deviance shapes resilience in crisis-affected organizations and investigating compassion organizing as a driver for this process. When I'm not at Judge Business School, you can find me playing board games, watching anime, or discovering a new part of Cambridge. Feel free to reach out if you need a listening ear, assistance or a new friend!
