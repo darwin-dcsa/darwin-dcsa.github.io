@@ -44,7 +44,7 @@ During Freshers’ Fortnight the bar will be hosting numerous events, including 
 
 <p align="justify">
 The bar relies on the student body to open every night. If you would like to be part of helping run one of the best
-parts of Darwin College student life or if you have any questions about the bar, please email the Bar Chair at dcsa_bar AT darwin.cam.ac.uk. Stay up to date with the latest updates by liking our <a href="https://www.facebook.com/darwincollegebar">facebook page</a>!
+parts of Darwin College student life or if you have any questions about the bar, please email the Bar Chair at dcsa_bar AT darwin.cam.ac.uk. Stay up to date with the latest updates by following our <a href="https://www.instagram.com/darwincollegebar/?hl=en">instagram account</a>!
 </p>
 <br>
 
