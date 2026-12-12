@@ -92,13 +92,12 @@ The BAME officer works with college to further the needs of Black, Indigenous, a
     <td style="vertical-align: middle">
         <strong>Communications Officer</strong><br/>
          dcsa_coms@darwin.cam.ac.uk<br/>
-         Janani VENKATESH <br/>
+         Valentina Abratti <br/>
         <p align="justify">
-Heya! I'm Janani, a PhD student in Earth Sciences, primarily based at the British Antarctic Survey. I'm researching how air bubbles trapped in ice core samples can be used as a proxy to study ice elevation changes in Antarctica during past climate transitions, and what that means for a warming future. When not in the cold lab, I'm happiest outdoors, in the mountains, and I love exploring new places and cultures. I have a wide range of hobbies and am always up for trying new things. Come say ‘Hi!’ if you see me in college and If you have any pressing questions or if you'd like to share something in the WhatsUp, please write to me at dcsa_coms@darwin.cam.ac.uk . I would love to chat! 🙂
-Fun fact: I'm fluent in 3 languages, rusty in 2 others and still learning new ones! 
+Hi! I'm Val, a first year PhD student working on a project focused on understanding the molecular basis of gene transcription through structural and biochemical assays. When I'm not at the LMB, you might find me drinking mate at the parlour (while writing the weekly newsletter), reading a Brandon Sanderson book, cooking or drawing. 
 <br><br>
 
-The Comms Officer is responsible for sending out the WhatsUp email blasts, maintaining the website, and otherwise attending to DCSA communication needs such as sitting on the college Information Services Committee. Please get in touch if you’d like to share something in WhatsUp or for any other communication-related needs. Speaking of which don’t forget to sign up for the <a href="https://lists.cam.ac.uk/sympa/subscribe/darwin-whatsup?previous_action=info">mailing list</a>!
+The Comms Officer is responsible for sending out the WhatsUp email blasts, posting on our instagram account, maintaining the website, and otherwise attending to DCSA communication needs such as sitting on the college Information Services Committee. Please get in touch if you’d like to share something in WhatsUp or for any other communication-related needs. Speaking of which don’t forget to sign up for the <a href="https://lists.cam.ac.uk/sympa/subscribe/darwin-whatsup?previous_action=info">mailing list</a>!
         </p>
     </td></tr>
 

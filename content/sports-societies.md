@@ -517,8 +517,7 @@ Darwin does Yoga!
 Darwin does Yoga! We offer Iyengar yoga classes twice a week with one of Cambridge's most sought-after teachers, Shaili Shafai.
 All levels are welcome! We run classes twice a week during the whole year: Online on Wednesdays 6-7:15pm and in-person Saturdays 2:00-3:15pm in the Bradfield room.
 <br>
-You can join our online classes by subscribing to our "Darwin College Yoga" mailing list to receive the class access details, and just turn up for the in person ones! We offer all the equipment needed, so if you would like to access some of it to join our
-online yoga classes, get in touch. We also offer more advanced workshops and social events once a term!
+You can join our online classes by subscribing to our "Darwin College Yoga" mailing list to receive the class access details, and just turn up for the in person ones! We offer all the equipment needed, so if you would like to access some of it to join our online yoga classes, get in touch. We also offer more advanced workshops and social events once a term!
 
 <strong>Contact:</strong><br>
 2026 contact TBC
@@ -528,10 +527,8 @@ online yoga classes, get in touch. We also offer more advanced workshops and soc
 # Get involved
 <br>
 If there’s a club/society not listed here,  not to worry - you can start it! To found a new club/society you need to have a President and a Treasurer, and 15 Darwin students need to sign up. Then, you can apply for funding from the DCSA Treasurer.  
-<br><br>
-Some clubs which have existed in the last couple of years are listed below. We
-may still have equipment for some of these activities, so do ask if you're
-interested!
+<br>
+Some clubs which have existed in the last couple of years are listed below. We may still have equipment for some of these activities, so do ask if you're interested!
 <br>
 
 If you're interested in starting or restarting a Darwin sports team or society,
