@@ -70,7 +70,7 @@ The Admiral of the Punts is responsible for all the punt club's vessels, includi
     
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-BAME.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-BAME.jpg" alt="[BAME Officer's picture]" width="300px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-BAME.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-BAME.jpeg" alt="[BAME Officer's picture]" width="300px"/></a>
     </td>
     <td style="vertical-align: middle">
         <strong>BAME Officer</strong><br/>
@@ -92,7 +92,7 @@ The BAME officer works with college to further the needs of Black, Indigenous, a
     <td style="vertical-align: middle">
         <strong>Communications Officer</strong><br/>
          dcsa_coms@darwin.cam.ac.uk<br/>
-         Valentina Abratti <br/>
+         Valentina ABRATTI <br/>
         <p align="justify">
 Hi! I'm Val, a first year PhD student working on a project focused on understanding the molecular basis of gene transcription through structural and biochemical assays. When I'm not at the LMB, you might find me drinking mate at the parlour (while writing the weekly newsletter), reading a Brandon Sanderson book, cooking or drawing. 
 <br><br>
