@@ -7,6 +7,7 @@ permalink: /meet-the-dcsa/
 <!-- Trinity --> 
 
 <table> 
+<!--
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
         <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-President.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-President.jpg" alt="[President's picture]" width="300px"/></a>
@@ -17,7 +18,7 @@ permalink: /meet-the-dcsa/
         <br/>
         <p align="justify"> 
 The President is the representative of the DCSA to College, voicing the opinions of the students to all College members. They coordinate the committee by chairing DCSA Regular Meetings and General Meetings. The President works very closely with the Secretary, Treasurer, and the rest of the committee to ensure work is completed. The President sits on the College Council as a student representative, attends fortnightly Cambridge Students’ Union meetings, and sits on numerous College committees (including Strategic Planning, PREVENT, Health & Safety, and Wine).
-        
+-->
 
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
