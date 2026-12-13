@@ -170,7 +170,7 @@ The Environmental & Ethical Affairs Officer is responsible for the coordination 
 
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpeg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpg" alt="[Events Officer's picture]" width="300px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpeg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpeg" alt="[Events Officer's picture]" width="300px"/></a>
     </td>
     <td style="vertical-align: middle">
         <strong>Events Officer</strong><br/>
@@ -201,7 +201,7 @@ The External Officer is responsible for managing relationships and organising as
     
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg" alt="[Families Officer's picture]" width="200px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg" alt="[Families Officer's picture]" width="300px"/></a>
     </td>
     <td style="vertical-align: middle">
         <strong>Families Officer</strong><br/>
@@ -259,7 +259,7 @@ I'm Andy, a third year engineering PhD student researching ground-borne vibratio
 <br>
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg" alt="[Sports and Societies Officer's II picture]" width="200px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg" alt="[Sports and Societies Officer's II picture]" width="300px"/></a>
     </td>
     <td style="vertical-align: middle">
          dcsa_sports@darwin.cam.ac.uk<br/>
