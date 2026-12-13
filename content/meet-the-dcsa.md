@@ -77,7 +77,6 @@ The Admiral of the Punts is responsible for all the punt club's vessels, includi
         dcsa_bame@darwin.cam.ac.uk<br>
         Peter GRANSTON<br/>
         <p align="justify">
-<br><br>
 Hey! I'm Peter, a first year PhD student in Management specializing in organisation theory. Currently, my work is focusing on how constructive deviance shapes resilience in crisis-affected organizations and investigating compassion organizing as a driver for this process. When I'm not at Judge Business School, you can find me playing board games, watching anime, or discovering a new part of Cambridge. Feel free to reach out if you need a listening ear, assistance or a new friend!
 
 <br><br>
@@ -103,15 +102,14 @@ The Comms Officer is responsible for sending out the WhatsUp email blasts, posti
 
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Disabilies.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Disabilities.jpg" alt="[Disabilities Officer's picture]" width="300px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Disabilies.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Disabilities.jpg" alt="[Disabilities Officer's picture]" width="200px"/></a>
     </td>
     <td style="vertical-align: middle">
         <strong>Disabilities Officer</strong><br/>
          dcsa_disabilities@darwin.cam.ac.uk<br/>
-         Elena LUCIANO-SUASTEGUI <br/>
+        Vacant <br/>
         <p align="justify">
-I am Elena Luciano-Suastegui, a first year PhD student working with the history of the British Quaternary Geology and images of science in East Anglia and Portugal in the twentieth century. As a disabilities officer, I am interested in getting to know the needs of our community to make Darwin more accessible. In the past months as a DCSA officer, I have responded to individual requests, including accessible yoga and meditation sessions. I am happy to coordinate events and requests for the future. Please, reach out to share your thoughts, requests, and ideas to dcsa_disabilities@darwin.cam.ac.uk
-<br><br>
+<br>
 
 The Disabilities Officer is a position to support other DCSA officers and the
 college to improve accessibility for, and inclusivity of, students
@@ -147,7 +145,7 @@ Hi! I’m Marine, a second-year PhD student in Clinical Neurosciences working on
 I look forward to hearing any fun creative ideas you have for future BOPS and cannot wait to dance the night away with you all!
        <br/>
        <p align="justify"> 
- <br><br>
+ <br>
 
 
 The Ents Officers coordinate, organise, and promote the Darwin BOPs. They are responsible for the music, decorations, security, and finances. They also work with the Events Officer to host other events throughout the year. Darwin BOPs are known for their vibrant atmosphere and original themes and they always have the most popular Cambridge bands performing. Think live music, themes, drinks, DJs, raffles, good vibes and dancing until the early morning... Reach out to them if you have any ideas! One officer is elected in November, and the other is elected in May.
@@ -172,15 +170,15 @@ The Environmental & Ethical Affairs Officer is responsible for the coordination 
 
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpg" alt="[Events Officer's picture]" width="300px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpeg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Events.jpg" alt="[Events Officer's picture]" width="300px"/></a>
     </td>
     <td style="vertical-align: middle">
         <strong>Events Officer</strong><br/>
          dcsa_events@darwin.cam.ac.uk<br/>
-         Vacant <br/>
+         Presley POEHLER <br/>
         <p align="justify">
 
- <br><br>
+Hi! I’m Presley, an MPhil student in Education and Psychology, focusing on children’s interaction with AI and its impact on relationships and schooling. When I’m not tucked away with a coffee in the reading room, you’ll likely find me wandering along Grantchester Meadows, enjoying a cosy pub with friends, or dreaming up some exciting events. I’m thrilled for this year, so please don’t hesitate to contact me—I’m always up for new ideas and conversations!
 
 The Events Officer coordinates, organises, and promotes social and entertainment activities in college, including the May Week Garden Party, summer BBQ, and other smaller events throughout the year. They also administer the DCSA’s College Calendar.
         </p>
@@ -203,7 +201,7 @@ The External Officer is responsible for managing relationships and organising as
     
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg" alt="[Families Officer's picture]" width="300px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Families.jpg" alt="[Families Officer's picture]" width="200px"/></a>
     </td>
     <td style="vertical-align: middle">
         <strong>Families Officer</strong><br/>
@@ -258,10 +256,10 @@ The role of the Q+ Officer is to act as a representative for the interests of LG
          Andrew JENKINS <br/>
         <p align="justify">
 I'm Andy, a third year engineering PhD student researching ground-borne vibration in buildings, having worked previously in civil engineering construction. You'll hear from me when there are opportunities to get involved in sports at any level, to support Darwinians in University-level sport as they crush O*ford in their Varsity matches, or if we're showing major sporting events in college. I’m also the person to talk to if you want to start a new Darwin society or sports team, or revive an old one.            
-<br><br>
+<br>
 <tr>
     <td class="meet-the-dcsa--profile-picture-container">
-        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg" alt="[Sports and Societies Officer's II picture]" width="300px"/></a>
+        <a href="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg"><img src="{{site.baseurl | absolute_url}}/images/DCSA/DCSA-Sports-Societies-II.jpg" alt="[Sports and Societies Officer's II picture]" width="200px"/></a>
     </td>
     <td style="vertical-align: middle">
          dcsa_sports@darwin.cam.ac.uk<br/>
@@ -298,7 +296,6 @@ Hello fellow Darwinians! My name is Megan and I am a Master’s student in Polit
         Dmitry FILIPPOV (any pronouns), Men's and NB Welfare<br/>
         <p align="justify">
 Hey, I am Dima. I am a 2nd year PhD student in quantum computing. My research focuses on architecture modelling and resources estimation. Outside of my work I love tea, board games, hiking and whatever my ADHD decides to hyperfocus on that week. I am also into a lot of geek stuff like videogames, anime, artsy movies and xianxia. Find me around college for a chat!
-<br><br>
 
 The Welfare Officers are the student contact for students who are in need of help or advice. The two can advise you how to deal with any issues you face and who you should contact to get the help you need. Together, they organise welfare events throughout the year, such as Welfare Teas and Welfare Walks. Drop us an email or come find us in College, if you need anything or just want to have a chat!
        </p>
