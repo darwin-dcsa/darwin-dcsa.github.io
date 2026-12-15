@@ -237,11 +237,11 @@ The International Officer is responsible for representing the needs of internati
     <td style="vertical-align: middle">
         <strong>Q+ Officer</strong><br/>
         dcsa_lgbtq@darwin.cam.ac.uk<br/>
-        Vacant <br/>
+        Olivia BINFIELD  <br/>
         <p align="justify">
 
-<br><br>
-
+<br>
+Hi, I’m Olivia, a first year PhD student in Zoology at the British Antarctic Survey. I love all things wildlife, but my  main study species are Wandering Albatross. I’m looking at their migratory ecology — essentially, why do birds choose to move in the way they do during the non-breeding season and what are the consequences of those decisions for their conservation. If I’m not in the reading room, darbar, or lurking on the Darwin islands, you can probably find me wandering the meadows of grantchester, camera in hand, in desperate hope of finding an owl.
 The role of the Q+ Officer is to act as a representative for the interests of LGBTQ+ students at the college level, as well as to organise social events, mixers and workshops benefiting the college’s LGBTQ+ community. Importantly, should any student have the slightest concern about their ability to express their gender or sexual identity in college, the Q+ Officer is always there to chat, advise and help out where possible.
         </p>
     </td></tr>
