@@ -11,10 +11,9 @@ permalink: /events/
 
 <div class="myIframe">
 
-<iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=Europe%2FLondon&src=NWEzYWQ2ODZlNWY0NDcwMGY4MTBhMGQ0ZTk3ZGUxNDVjNzQxYWYyMGRiYzY1YjUzNzk3YjliYTQzNTVjNWViMkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZGUxNGU3YWY4OWI2MzM4MGZiMWI1OWE5ZDU2NDk0MWI3Y2NjNzZlOGViNGQ2ZDkwOWViNDhlY2U4MmU0YmRjYkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=OHZpYW1tbWVuOHFiOTZ1aDd0cjkwYWl1MTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23AD1457&color=%23616161&color=%23D50000" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<iframe src="https://outlook.cloud.microsoft/calendar/published/bded6a831bf049098cb2b49d3b5bdc00@darwin.cam.ac.uk/00d4d04d5efc46828492016d1eb235f34762491912219556073/calendar.html" title="DCSA events calendar" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 
 </div>
 
-You can use the plus symbol in the bottom right corner of the calendar to add each of the calendars to your personal
-calendar, so you will always be up to date.
+You can subscribe to the calendar from Outlook to keep up to date with DCSA events.
 {: .text-justify}
